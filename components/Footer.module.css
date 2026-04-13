@@ -1,0 +1,127 @@
+.footer {
+  background: #1a1a1a;
+  color: white;
+  padding: 48px 0 0;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr;
+  gap: 40px;
+}
+
+@media (max-width: 768px) {
+  .inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+.col {}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 14px;
+}
+
+.logoIcon {
+  color: #e8383d;
+  font-size: 20px;
+}
+
+.logoText {
+  font-size: 22px;
+  font-weight: 800;
+  color: white;
+  letter-spacing: -0.5px;
+}
+
+.about {
+  font-size: 13px;
+  color: #aaa;
+  line-height: 1.6;
+  max-width: 300px;
+}
+
+.colTitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 16px;
+}
+
+.linkList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.linkList li a {
+  font-size: 13px;
+  color: #aaa;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.linkList li a:hover {
+  color: #e8383d;
+}
+
+.contactList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.contactList li {
+  font-size: 13px;
+  color: #aaa;
+}
+
+.payIcons {
+  display: flex;
+  gap: 8px;
+}
+
+.payIcon {
+  font-size: 20px;
+}
+
+.bottom {
+  border-top: 1px solid #333;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bottom p {
+  font-size: 12px;
+  color: #666;
+}
+
+.socialIcons {
+  display: flex;
+  gap: 10px;
+}
+
+.socialIcons a {
+  font-size: 16px;
+  text-decoration: none;
+  color: #aaa;
+  transition: color 0.2s;
+}
+
+.socialIcons a:hover {
+  color: #e8383d;
+}

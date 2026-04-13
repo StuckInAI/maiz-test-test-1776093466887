@@ -1,0 +1,434 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: #666;
+}
+
+.breadcrumb a {
+  color: #e8383d;
+  text-decoration: none;
+}
+
+.heroSection {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 24px;
+  align-items: flex-start;
+}
+
+.heroImage {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.heroInfo {
+  flex: 1;
+}
+
+.ratingRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.stars {
+  font-size: 18px;
+}
+
+.ratingText {
+  font-size: 14px;
+  color: #666;
+}
+
+.restaurantName {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 8px;
+  color: #1a1a1a;
+}
+
+.cuisine {
+  font-size: 16px;
+  color: #666;
+  margin: 0 0 8px;
+}
+
+.locationRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: #666;
+}
+
+.locationIcon {
+  font-size: 16px;
+}
+
+.actionButtons {
+  display: flex;
+  gap: 12px;
+}
+
+.shareBtn {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.saveBtn {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.saveBtn.saved {
+  background: #fff0f0;
+  border-color: #e8383d;
+  color: #e8383d;
+}
+
+.tabBar {
+  display: flex;
+  gap: 0;
+  border-bottom: 2px solid #eee;
+  margin-bottom: 24px;
+}
+
+.tabBtn {
+  padding: 12px 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  color: #666;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+}
+
+.tabBtn.activeTab {
+  color: #e8383d;
+  border-bottom-color: #e8383d;
+  font-weight: 600;
+}
+
+.menuLayout {
+  display: flex;
+  gap: 24px;
+}
+
+.categoryNav {
+  width: 160px;
+  flex-shrink: 0;
+}
+
+.catBtn {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  font-size: 14px;
+  color: #444;
+  border-radius: 8px;
+  margin-bottom: 4px;
+}
+
+.catBtn.activeCat {
+  background: #fff0f0;
+  color: #e8383d;
+  font-weight: 600;
+}
+
+.menuAndCart {
+  display: flex;
+  gap: 24px;
+  flex: 1;
+}
+
+.menuItems {
+  flex: 1;
+}
+
+.categorySection {
+  margin-bottom: 32px;
+}
+
+.categoryTitle {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #1a1a1a;
+}
+
+.itemsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.menuCard {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  background: #fff;
+  align-items: center;
+}
+
+.menuCardImg {
+  width: 100px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.menuCardInfo {
+  flex: 1;
+}
+
+.menuCardName {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 4px;
+}
+
+.menuCardDesc {
+  font-size: 13px;
+  color: #888;
+  margin: 0 0 8px;
+}
+
+.priceRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.price {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.originalPrice {
+  font-size: 13px;
+  color: #aaa;
+  text-decoration: line-through;
+}
+
+.addBtn {
+  padding: 6px 18px;
+  background: #e8383d;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.qtyControls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.qtyControls button {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid #e8383d;
+  background: #fff;
+  color: #e8383d;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cartPanel {
+  width: 280px;
+  flex-shrink: 0;
+}
+
+.orderTypeBar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.orderTypeBtn {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.orderTypeBtn.activeType {
+  background: #e8383d;
+  color: #fff;
+  border-color: #e8383d;
+}
+
+.cartBox {
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.cartTitle {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.emptyCart {
+  font-size: 14px;
+  color: #aaa;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.cartItem {
+  display: flex;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+  align-items: center;
+}
+
+.cartItemImg {
+  width: 48px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.cartItemInfo {
+  flex: 1;
+}
+
+.cartItemName {
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0 0 2px;
+}
+
+.cartItemQty {
+  font-size: 12px;
+  color: #888;
+  margin: 0 0 2px;
+}
+
+.cartItemPrice {
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.cartQtyControls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.cartQtyControls button {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.summaryBox {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #eee;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.summaryTotal {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  font-weight: 700;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #eee;
+}
+
+.totalAmount {
+  color: #e8383d;
+}
+
+.checkoutBtn {
+  width: 100%;
+  padding: 12px;
+  background: #e8383d;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+.infoSection {
+  padding: 16px;
+  background: #f9f9f9;
+  border-radius: 12px;
+}
+
+.infoSection h2 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.infoSection p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 8px;
+}
